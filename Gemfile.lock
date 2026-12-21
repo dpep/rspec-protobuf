@@ -8,7 +8,7 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    debug (1.11.2)
+    debug (1.12.0)
       irb (~> 1.10)
       reline (>= 0.3.8)
     diff-lcs (1.6.2)
@@ -65,7 +65,7 @@ DEPENDENCIES
 
 CHECKSUMS
   bundler (4.0.14) sha256=d09a0a965cf772266a7e49e83610be7c2f4e49e61134c42a56804bb383cc24b8
-  debug (1.11.2) sha256=8f124b8f1811a1f02b28087fea6febd663176311ff378e148fbdffbcf001b894
+  debug (1.12.0) sha256=5d59f4a5469958b112acf597219fad6ea9cf9283ed478723bd481369c8ee90ca
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
   erb (6.1.0) sha256=23b3069b7da84f36519eb4a18f40bb8e79b98efa9afacdaaf19e39eff350037b
   google-protobuf (4.37.0) sha256=405b47025fdb1cd733a5d9fe5e44d8221efa8ee0b3fc58830c4239bff63a6834
